@@ -1,2 +1,7 @@
 /.angular/
 /node_modules/
+**/.DS_Store
+/api/bin/
+/api/obj/
+/tests/**/bin/
+/tests/**/obj/
